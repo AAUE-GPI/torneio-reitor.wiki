@@ -4,4 +4,6 @@ Podem ver o design do site do reitor no seguinte link:
 
 Acedam e saquem a pasta do torneio do reitor para verem o que é suposto fazer.
 
-Para verem o que fazer para começarem com o CodeIgnitter vão á pagina da wiki sobre o CodeIgnitter.
+Para verem o que fazer para começarem com o CodeIgnitter vão á pagina da wiki sobre o CodeIgnitter:
+
+[CodeIgnitter](https://github.com/AAUE-GPI/torneio-reitor/wiki/CodeIgnitter)
